@@ -1,0 +1,8 @@
+asset,exp_return,volatility,safety,liquidity,inflation_beating,tax_eff,note
+savings,3.0,0,5,5,1,2,Savings account. Very safe and instant access but low growth.
+fd,6.5,0,5,3,2,2,Fixed deposit. Safe and fixed rate but interest is taxed and early exit has a penalty.
+debt_fund,7.0,3,4,4,2,3,Debt mutual fund. Lends to governments and companies. Small ups and downs.
+ppf,7.0,0,5,1,2,5,Public Provident Fund. Government scheme. Locked for a long time but tax friendly.
+gold,8.0,14,3,4,4,3,Gold. Protects against rising prices but can swing a lot.
+index_fund,11.0,16,2,4,5,4,Index fund copying a market list such as Nifty 50. Best long-term growth but big ups and downs.
+hybrid,9.0,9,3,4,4,3,Hybrid fund. Mix of shares and debt in one fund.

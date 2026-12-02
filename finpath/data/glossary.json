@@ -1,0 +1,82 @@
+{
+  "inflation": {
+    "meaning": "Prices slowly rise over time, so the same money buys less than before.",
+    "example": "At 6% inflation, a Rs 100 snack costs about Rs 106 next year.",
+    "now": "Check the latest inflation figure in the economy summary. It decides how fast your goal's cost grows."
+  },
+  "repo_rate": {
+    "meaning": "The interest rate at which the RBI lends money to banks. It guides loan and FD rates.",
+    "example": "When the repo rate goes up, banks usually charge more on loans and pay more on new FDs.",
+    "now": "Check the latest repo rate in the economy summary. It hints whether FD rates may rise or fall."
+  },
+  "gdp_growth": {
+    "meaning": "How fast the whole country's yearly income and output is growing.",
+    "example": "Like a shop whose yearly sales grow 6%: a growing economy usually means growing company profits.",
+    "now": "Strong growth tends to support shares. Slow growth makes safer choices more attractive."
+  },
+  "real_return": {
+    "meaning": "What your money really earns after taking away inflation.",
+    "example": "An FD pays 7% but inflation is 6%, so your real gain is only about 1%.",
+    "now": "If real return is near zero, your money is standing still in buying power."
+  },
+  "fd": {
+    "meaning": "Fixed deposit: you lock money in a bank for a fixed time and earn a fixed rate.",
+    "example": "Put Rs 1,00,000 in a 1-year FD at 6.5% and you get about Rs 1,06,500 back.",
+    "now": "FDs suit goals under 3 years, where you cannot risk losing money."
+  },
+  "sip": {
+    "meaning": "Systematic Investment Plan: you invest a fixed amount every month instead of a big sum at once.",
+    "example": "Investing Rs 5,000 on the 5th of every month is a SIP of Rs 5,000.",
+    "now": "Your plan tells you the monthly SIP needed for each goal."
+  },
+  "mutual_fund": {
+    "meaning": "A basket where many people pool money and a professional invests it in shares, bonds or gold.",
+    "example": "Instead of buying 50 shares yourself, you buy one fund that holds all 50.",
+    "now": "Funds are how most beginners reach shares and bonds without picking them one by one."
+  },
+  "index_fund": {
+    "meaning": "A mutual fund that simply copies a market list, such as the Nifty 50, instead of picking stocks.",
+    "example": "If the Nifty 50 rises 10%, an index fund that copies it rises about 10%.",
+    "now": "Index funds are a common choice for long goals because they are simple and low cost."
+  },
+  "volatility": {
+    "meaning": "How much an investment's value jumps up and down.",
+    "example": "A Rs 1,00,000 share investment may show Rs 85,000 one month and Rs 1,10,000 later. An FD never shows that.",
+    "now": "The higher the volatility, the longer you should be able to wait. That is why short goals avoid shares."
+  },
+  "compounding": {
+    "meaning": "Earning returns on your earlier returns, so growth speeds up over time.",
+    "example": "Rs 10,000 at 10% a year becomes about Rs 25,937 in 10 years, not just Rs 20,000.",
+    "now": "Starting early matters more than investing a lot. Time does the heavy lifting."
+  },
+  "emergency_fund": {
+    "meaning": "Cash kept aside for surprises like job loss or hospital bills.",
+    "example": "If your monthly expenses are Rs 30,000, keep Rs 90,000 to Rs 1,80,000 aside.",
+    "now": "Build this before investing for goals, so you never break an investment in a crisis."
+  },
+  "asset_allocation": {
+    "meaning": "How you split your money between types of assets such as shares, bonds, gold and FDs.",
+    "example": "Putting 50% in shares, 30% in debt, 10% in gold and 10% in FD is an allocation.",
+    "now": "Your plan gives a different split for each goal, based on time left and your comfort with risk."
+  },
+  "liquidity": {
+    "meaning": "How quickly you can turn an investment into cash without losing value.",
+    "example": "A savings account is available instantly. A 15-year PPF is hard to withdraw early.",
+    "now": "Money needed soon should stay liquid."
+  },
+  "diversification": {
+    "meaning": "Not putting all your money in one place, so one bad bet does not sink you.",
+    "example": "If you own both shares and gold, a fall in one may be cushioned by the other.",
+    "now": "Your suggested mix spreads money across several asset types."
+  },
+  "rupee_cost_averaging": {
+    "meaning": "Investing a fixed amount regularly means you buy more units when prices are low and fewer when high.",
+    "example": "Rs 5,000 buys 50 units at Rs 100 and 100 units at Rs 50, so your average price drops.",
+    "now": "This is why a monthly SIP reduces the stress of picking the 'right' time."
+  },
+  "goal_based_investing": {
+    "meaning": "Planning your investments around each goal's cost and deadline instead of investing randomly.",
+    "example": "A trip in 2 years goes into safe FDs, while retirement in 25 years can go into shares.",
+    "now": "FinPath checks each goal separately and tells you if it is realistic."
+  }
+}
