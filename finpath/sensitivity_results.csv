@@ -1,0 +1,31 @@
+scenario,persona,goal,verdict,chance_%
+Base,Fresh graduate,Bike,Unrealistic,0
+Base,Fresh graduate,House down payment,Unrealistic,42
+Base,Young couple,House down payment,Unrealistic,17
+Base,Young couple,Holiday,Realistic,100
+Base,Mid-career parent,Child education,Realistic,77
+Base,Mid-career parent,Car,Realistic,95
+Base,Pre-retiree,Retirement top-up,Unrealistic,0
+Base,Pre-retiree,Daughter wedding,Stretch,66
+Base,Gig worker,Bike,Unrealistic,0
+Base,Gig worker,School fees fund,Unrealistic,0
+Inflation +2 points,Fresh graduate,Bike,Unrealistic,0
+Inflation +2 points,Fresh graduate,House down payment,Unrealistic,18
+Inflation +2 points,Young couple,House down payment,Unrealistic,5
+Inflation +2 points,Young couple,Holiday,Realistic,100
+Inflation +2 points,Mid-career parent,Child education,Realistic,78
+Inflation +2 points,Mid-career parent,Car,Stretch,75
+Inflation +2 points,Pre-retiree,Retirement top-up,Unrealistic,0
+Inflation +2 points,Pre-retiree,Daughter wedding,Stretch,69
+Inflation +2 points,Gig worker,Bike,Unrealistic,0
+Inflation +2 points,Gig worker,School fees fund,Unrealistic,0
+Returns -2 points,Fresh graduate,Bike,Unrealistic,0
+Returns -2 points,Fresh graduate,House down payment,Unrealistic,27
+Returns -2 points,Young couple,House down payment,Unrealistic,8
+Returns -2 points,Young couple,Holiday,Realistic,100
+Returns -2 points,Mid-career parent,Child education,Realistic,78
+Returns -2 points,Mid-career parent,Car,Realistic,95
+Returns -2 points,Pre-retiree,Retirement top-up,Unrealistic,0
+Returns -2 points,Pre-retiree,Daughter wedding,Stretch,70
+Returns -2 points,Gig worker,Bike,Unrealistic,0
+Returns -2 points,Gig worker,School fees fund,Unrealistic,0

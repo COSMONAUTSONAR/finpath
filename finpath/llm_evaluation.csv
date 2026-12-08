@@ -1,0 +1,6 @@
+persona,flesch_template,source,faithful,flesch_llm
+Fresh graduate,69.8,llm-rejected,False,71.2
+Young couple,69.3,llm-rejected,False,68.3
+Mid-career parent,69.6,llm,True,72.4
+Pre-retiree,70.5,llm-rejected,False,59.3
+Gig worker,70.9,llm,True,66.7

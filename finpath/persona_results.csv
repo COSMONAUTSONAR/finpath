@@ -1,0 +1,11 @@
+persona,risk,goal,years,sip_needed,sip_available,chance_%,verdict,safety_checks_failed
+Fresh graduate,Moderate,Bike,2,5079,4800,0,Unrealistic,2
+Fresh graduate,Moderate,House down payment,8,9853,9600,42,Unrealistic,2
+Young couple,Moderate,House down payment,6,32566,27890,17,Unrealistic,0
+Young couple,Moderate,Holiday,2,6238,8110,100,Realistic,0
+Mid-career parent,Moderate,Child education,12,15668,20368,77,Realistic,0
+Mid-career parent,Moderate,Car,4,10554,13721,95,Realistic,0
+Pre-retiree,Conservative,Retirement top-up,6,180284,98743,0,Unrealistic,0
+Pre-retiree,Conservative,Daughter wedding,3,8659,11257,66,Stretch,0
+Gig worker,Conservative,Bike,2,4233,2800,0,Unrealistic,4
+Gig worker,Conservative,School fees fund,5,6631,2800,0,Unrealistic,4
