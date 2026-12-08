@@ -85,9 +85,24 @@ def _generate(llm, system, user, max_new_tokens=250):
     return out[-1]["content"].strip() if isinstance(out, list) else str(out).strip()
 
 
-SYSTEM = ("You explain money plans to beginners in simple English. Use ONLY numbers that appear in the "
-          "JSON. Copy amounts exactly as given. Do not add new numbers, product names or guarantees. "
-          "No lists. Maximum 120 words.")
+SYSTEM = ("You explain money plans to beginners in simple English. Amounts are Indian rupees: write 'Rs' "
+          "before the number, never '$'. Fields ending in per_month are monthly, not yearly. Use ONLY numbers "
+          "that appear in the JSON and copy them exactly. Do not add new numbers, product names or guarantees. "
+          "Mention the verdict word. No lists. Maximum 100 words.")
+
+
+def _plain(g):
+    """Clear, unit-labelled facts for one goal (helps small models avoid mixing things up)."""
+    return {"goal_name": g["name"], "years_to_goal": g["years"], "cost_today_Rs": g["target_today"],
+            "cost_after_inflation_Rs": g["future_cost"], "needed_per_month_Rs": g["sip_needed"],
+            "can_invest_per_month_Rs": g["sip_available"], "chance_of_success_percent": round(g["prob"] * 100),
+            "verdict": g["verdict"], "shares_percent": round(g["alloc"].get("equity", 0) * 100)}
+
+
+def _text_ok(txt, ctx, g):
+    """Numbers must match, no dollar signs, and the verdict must be stated."""
+    ok, _ = check_numbers(txt, ctx)
+    return ok and "$" not in txt and g["verdict"].lower() in txt.lower()
 
 
 def explain(facts, llm=None):
@@ -97,10 +112,10 @@ def explain(facts, llm=None):
         return tmpl, "template"
     parts, rejected = [], False
     for g in facts["goals"]:
-        ctx = {"as_of": facts["as_of"], "inflation": facts["inflation"],
-               "real_fd_rate": facts["real_fd_rate"], "regime": facts["regime"], "goal": g}
+        ctx = {"as_of": facts["as_of"], "inflation_percent": round(facts["inflation"] * 100, 1),
+               "real_fd_return_percent": round(facts["real_fd_rate"] * 100, 1), "goal": _plain(g)}
         txt = _generate(llm, SYSTEM, "Explain this goal result:\n" + json.dumps(ctx))
-        ok, _ = check_numbers(txt, ctx)
+        ok = _text_ok(txt, ctx, g)
         if ok:
             parts.append(txt)
         else:
